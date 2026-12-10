@@ -1,12 +1,5 @@
 Campus AirWatch: PM2.5 forecast vs baseline explorer
 
-Deployment
-Upload the extracted files to the connected GitHub repository, keeping tests/test_model.py inside tests. Keep app.py, phagwara_daily.csv, styles.css and requirements.txt together at the repository root. The Streamlit entry point is app.py. The reveal now uses Streamlit session state; the previous app.js is unused.
-
-Run locally (Python 3.11 or newer)
-python -m pip install -r requirements.txt
-python -m unittest discover -s tests -v
-python -m streamlit run app.py
 
 Changes and rationale
 1. Yesterday and the trailing 3-day mean are scored from the first eligible target. Ridge requires 30 earlier complete training examples. All model comparisons use the same target dates, and each score includes MAE, RMSE and sample size.
