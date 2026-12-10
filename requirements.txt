@@ -1,0 +1,4 @@
+numpy>=1.26,<3
+pandas>=2.2,<4
+streamlit>=1.56,<2
+altair>=5.4,<7

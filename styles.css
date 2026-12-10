@@ -1,0 +1,25 @@
+.stApp {background:#f2f6ef;color:#013220;font-family:Inter,Arial,sans-serif}
+[data-testid="stHeader"] {background:transparent}
+.block-container {max-width:960px;padding-top:3.8rem}
+.hero {position:relative;isolation:isolate;overflow:hidden;background:#013220;
+ color:#fff;border-radius:22px;padding:clamp(24px,5vw,56px);margin-bottom:24px}
+.hero:after {content:"";position:absolute;z-index:-1;inset:0;
+ background:repeating-radial-gradient(ellipse at 109% 110%,transparent 0 15px,
+ #a2db793b 16px 17px,transparent 18px 27px);
+ mask-image:linear-gradient(90deg,transparent 8%,black 92%)}
+.hero small {font:600 .82rem Inter,Arial,sans-serif;color:#dcf5cb;letter-spacing:.07em}
+.hero h1 {font:750 clamp(2.8rem,8vw,5.7rem)/1 Inter,Arial,sans-serif;
+ color:white;letter-spacing:-.065em;margin:.35em 0 .15em;padding:0}
+.hero h1 span {color:#c4ff73}
+.hero p {margin:0;color:white;font-size:1.08rem}
+[data-testid="stMetric"] {background:#013220;color:#fff;border-radius:14px;padding:18px 20px}
+[data-testid="stMetricLabel"] p {color:#def2df}
+[data-testid="stMetricValue"] {color:#c4ff73}
+[data-testid="stWidgetLabel"] p,.stApp h3 {color:#013220}
+.stApp button:focus-visible {outline:3px solid #459959;outline-offset:3px}
+.stButton button {background:#013220;color:white;border:1px solid #013220;border-radius:24px;
+ padding:.4rem 1.25rem}
+.stButton button:hover {background:#c4ff73;color:#013220;border-color:#013220}
+.details {color:#365744;font-size:.9rem}
+.stButton button {cursor:pointer;font:inherit}
+.details a {color:#145b39}
